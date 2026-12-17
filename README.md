@@ -49,10 +49,8 @@ desktop-voice-assistant/
 ├── backend/
 │   ├── ai/
 │   ├── services/
-│   ├── assistant.py
-│   ├── app.py
+│   ├── main-assistant.py
 │   ├── action_dispatcher.py
-│   └── requirements.txt
 │
 ├── frontend/
 │   ├── src/
@@ -60,7 +58,6 @@ desktop-voice-assistant/
 │   └── package.json
 │
 ├── README.md
-└── .gitignore
 ```
 
 *Note: The directory structure may evolve as development continues.*
@@ -77,7 +74,7 @@ desktop-voice-assistant/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/desktop-voice-assistant.git
+git clone https://github.com/KSparks04/desktop-voice-assistant.git
 cd desktop-voice-assistant
 ```
 
