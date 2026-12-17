@@ -139,6 +139,10 @@ npm run dev
 
 The frontend can then be accessed through the local development URL provided by Vite.
 
+<img width="849" height="431" alt="Screenshot 2026-12-16 200108" src="https://github.com/user-attachments/assets/8b7629bf-b788-4bc2-a754-758cc08ca068" />
+
+<img width="483" height="316" alt="Screenshot 2026-12-16 200137" src="https://github.com/user-attachments/assets/f601f858-6101-41e4-94ad-3f1d4a34600c" />
+
 ## Future Improvements
 
 - Improve wake-word detection reliability and reduce false activations.
